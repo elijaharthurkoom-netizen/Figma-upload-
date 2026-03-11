@@ -1,0 +1,5 @@
+{
+  "name": "Figma Mobile Pro",
+  "description": "A professional mobile wrapper for the Figma desktop editor with custom HUD, shortcut mapping, and touch-to-right-click translation.",
+  "requestFramePermissions": []
+}
